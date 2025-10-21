@@ -1,0 +1,57 @@
+namespace estudocsharp2;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        ApresentarPrograma();
+
+        Console.WriteLine("Informe a primeira nota:");
+        double nota1 = Convert.ToDouble(Console.ReadLine());
+
+        Console.WriteLine("Informe a segunda nota:");
+        double nota2 = Convert.ToDouble(Console.ReadLine());
+
+        Console.WriteLine("Informe a terceira nota:");
+        double nota3 = Convert.ToDouble(Console.ReadLine());
+
+
+        double media = Media(nota1, nota2, nota3);
+        string situacao = Situacao(media);
+
+        Console.WriteLine("Média: " + media.ToString("0.00"));
+        Console.WriteLine("Situação: " + situacao);
+    }
+
+    public static void ApresentarPrograma()
+    {
+        Console.WriteLine("-----------------------");
+        Console.WriteLine("-- PROGRAMA DA MÉDIA --");
+        Console.WriteLine("-----------------------");
+    }
+
+
+    public static string Situacao(double media)
+    {
+        string situacao = "";
+
+        if (media >= 5)
+        {
+            situacao = "Aprovado";
+        }
+        else
+        {
+            situacao = "Reprovado";
+        }
+
+        return situacao;
+    }
+
+
+    public static double Media(double n1, double n2, double n3)
+    {
+        double m = (n1 + n2 + n3) / 3;
+        return m;
+    }
+
+}

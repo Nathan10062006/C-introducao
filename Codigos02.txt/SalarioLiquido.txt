@@ -1,0 +1,43 @@
+using System;
+using System.Globalization;
+
+namespace Session3_C
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("---------------------------------------------");
+            Console.WriteLine("-- PROGRAMA DO SALÁRIO LÍQUIDO --");
+            Console.WriteLine("---------------------------------------------");
+
+            
+            Console.WriteLine("Informe o salário base de um funcionario:");
+            decimal salario = Convert.ToDecimal(Console.ReadLine()); 
+            Console.WriteLine("Informe a porcentagem do bônus mensal:");
+            decimal porcentagem = Convert.ToDecimal(Console.ReadLine()); 
+            Console.WriteLine("Informe o total de descontos em reais:");
+            decimal descontosEmReais = Convert.ToDecimal(Console.ReadLine()); 
+
+            decimal salarioLiquido = CalcularSalarioLiquido(
+               salario, 
+               porcentagem, 
+               descontosEmReais 
+            );
+            
+            Console.WriteLine($"Seu salário líquido é de R$ {salarioLiquido:N2}"); 
+            
+        }
+
+        public static decimal CalcularSalarioLiquido(
+            decimal salarioBase, 
+            decimal bonusPorcentagem, 
+            decimal totalDescontosEmReais) 
+        {
+            decimal valorBonus = (bonusPorcentagem / 100.0M) * salarioBase;
+            decimal salarioBruto = salarioBase + valorBonus;
+            decimal salarioLiquido = salarioBruto - totalDescontosEmReais;
+            return salarioLiquido;
+        }
+    }
+}

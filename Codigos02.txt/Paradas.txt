@@ -1,0 +1,38 @@
+using System;
+using System.Globalization;
+
+namespace Session3_C
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("-----------------------");
+            Console.WriteLine("-- PROGRAMA DO ABASTECIMENTO --");
+            Console.WriteLine("-----------------------");
+
+            Console.WriteLine("Informe a capacidade do tanque:");
+            decimal tanque = Convert.ToDecimal(Console.ReadLine());
+
+            Console.WriteLine("Informe o consumo:");
+            decimal consumo = Convert.ToDecimal(Console.ReadLine());
+
+            Console.WriteLine("Informe a distância da viagem:");
+            decimal distancia = Convert.ToDecimal(Console.ReadLine());
+            decimal distTanque = Solicitar(tanque, consumo);
+            int totalAbastecimentos = Pedir(distancia, distTanque);
+            Console.WriteLine($"Total de abastecimentos: {totalAbastecimentos}");
+        }
+        public static decimal Solicitar(decimal valor, decimal consumo)
+        {
+            decimal distanque = valor * consumo; 
+            return distanque;
+        }
+
+        public static int Pedir(decimal distancia, decimal distanque) 
+        {
+            int qtdAbastecida = (int)((distancia / distanque) + 1);
+            return qtdAbastecida;
+        }
+    }
+}

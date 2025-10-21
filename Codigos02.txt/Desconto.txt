@@ -1,0 +1,23 @@
+using System.Globalization;
+
+namespace Session3_C;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Programa valores das compras");
+        Console.WriteLine("Digite o valor de uma compra:");
+        decimal valor = Convert.ToDecimal(Console.ReadLine());
+        Console.WriteLine("Digite o valor de desconto da compra:");
+        decimal valor1 = Convert.ToDecimal(Console.ReadLine());
+        decimal valorfinal = Solicitar(valor,valor1);
+        Console.WriteLine("O valor de sua compra é " + valorfinal);
+    }
+
+    public static decimal Solicitar(decimal valor, decimal valor1)
+    {
+        decimal valorfinal = valor / valor1;
+        return valorfinal;
+    }
+}

@@ -1,0 +1,25 @@
+using System.Globalization;
+
+namespace Session3_C;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("-----------------------");
+        Console.WriteLine("Programa das parcelas");
+        Console.WriteLine("-----------------------");
+        Console.WriteLine("Digite o valor total das compras:");
+        decimal valor = Convert.ToDecimal(Console.ReadLine());
+        Console.WriteLine("Digite o numero total das parcelas desejadas:");
+        decimal parcelas = Convert.ToDecimal(Console.ReadLine());
+        decimal conversão = Solicitar(valor,parcelas);
+        Console.WriteLine("O parcelamento de suas compras é "+ conversão);
+    }
+
+    public static decimal Solicitar(decimal valor, decimal parcelas)
+    {
+        decimal conversão = valor/parcelas;
+        return conversão;
+    }
+}

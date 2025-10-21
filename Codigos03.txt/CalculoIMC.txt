@@ -1,0 +1,41 @@
+
+using System.IO.Compression;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Apresentar();
+        CalculoIMC();
+    }
+    public static void CalculoIMC()
+    {
+       Console.WriteLine("Qual a altura da pessoa?");
+        decimal altura = Convert.ToDecimal(Console.ReadLine());
+
+        Console.WriteLine("Quantos quilos a pessoa pesa?");
+        decimal peso = Convert.ToDecimal(Console.ReadLine());
+
+        decimal IMC = peso/(altura * altura);
+
+        Console.WriteLine($"Seu IMC é {IMC:F6}");
+
+        if (IMC>25)
+        {
+            Console.WriteLine("Está acima do peso ideal");
+        }
+        else
+
+        {
+            Console.WriteLine("Não está a acima do peso ideal");
+        }
+    }
+    public static void Apresentar()
+    {
+        Console.WriteLine("-------------------");
+        Console.WriteLine("PROGRAMA DO IMC");
+        Console.WriteLine("-------------------");
+    }    
+
+}
+

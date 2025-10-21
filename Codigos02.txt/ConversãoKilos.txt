@@ -1,0 +1,23 @@
+using System.Globalization;
+
+namespace Session3_C;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("-----------------------");
+        Console.WriteLine("Programa das conversões");
+        Console.WriteLine("-----------------------");
+        Console.WriteLine("Digite o valor que será convertido:");
+        decimal valor = Convert.ToDecimal(Console.ReadLine());
+        decimal conversão = solicitar(decimal,valor);
+        Console.WriteLine("A conversão do valor citado é  " + conversão);
+    }
+
+    public static decimal Solicitar(decimal valor)
+    {
+        decimal conversão = valor * 1000;
+        return conversão;
+    }
+}

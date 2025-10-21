@@ -1,0 +1,66 @@
+using System;
+using System.Globalization;
+
+namespace Session3_C
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            
+
+            Console.WriteLine("---------------------------------------------");
+            Console.WriteLine("-- PROGRAMA DE VENDA DE AÇAÍ COM DESCONTO --");
+            Console.WriteLine("---------------------------------------------");
+
+            
+            Console.WriteLine("Informe a quantidade de açais pequenos desejados:");
+            int peq = Convert.ToInt32(Console.ReadLine());
+            
+            Console.WriteLine("Informe a quantidade de açais medios desejados:");
+            int medio = Convert.ToInt32(Console.ReadLine());
+            
+            Console.WriteLine("Informe a quantidade de açais grandes desejados:");
+            int grande = Convert.ToInt32(Console.ReadLine());
+
+            
+            Console.WriteLine("Informe o valor do cupom de desconto em porcentagem");
+            decimal descontoPercentual = Convert.ToDecimal(Console.ReadLine()); 
+
+            
+            decimal precoPequeno = 13.50M;
+            decimal precoMedio = 15.00M;
+            decimal precoGrande = 17.50M;
+
+            
+            decimal totalAPagar = CalcularTotalComDesconto(
+                peq, precoPequeno,
+                medio, precoMedio,
+                grande, precoGrande,
+                descontoPercentual 
+            );
+            Console.WriteLine($"Total a pagar é R$ {totalAPagar:N1}"); 
+        }
+
+      
+        public static decimal CalcularTotalComDesconto(
+            int qtdPequeno, decimal precoPequeno,
+            int qtdMedio, decimal precoMedio,
+            int qtdGrande, decimal precoGrande,
+            decimal descontoPercentual) 
+        {
+            
+            decimal subtotal = (qtdPequeno * precoPequeno) +
+                               (qtdMedio * precoMedio) +
+                               (qtdGrande * precoGrande);
+
+            
+            decimal valorDesconto = (subtotal * descontoPercentual) / 100.0M;
+            
+            
+            decimal totalAPagar = subtotal - valorDesconto;
+            
+            return totalAPagar;
+        }
+    }
+}

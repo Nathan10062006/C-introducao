@@ -1,0 +1,33 @@
+using System;
+using System.Globalization;
+
+namespace Session3_C
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("---------------------------------------------");
+            Console.WriteLine("-- PROGRAMA DE VERIFICAÇÃO DE FEBRE --");
+            Console.WriteLine("---------------------------------------------");
+
+            Console.WriteLine("Informe a temperatura corporal em graus Celsius:");
+            decimal temperatura = Convert.ToDecimal(Console.ReadLine()); 
+            int resultadoCodigo = VerificarFebre(temperatura);
+            string resultadoFinal = (resultadoCodigo == 1) ? "true" : "false";
+            Console.WriteLine($"Você está com febre? {resultadoFinal}"); 
+        }
+        public static int VerificarFebre(decimal temperatura) 
+        {
+            decimal LIMITE_FEBRE = 37.3M;
+            if (temperatura >= LIMITE_FEBRE)
+            {
+                return 1;
+            }
+            else
+            {
+                return 0;
+            }
+        }
+    }
+}

@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Desktop\Session3-C\bin\Debug\net9.0\Session3-C.exe
+C:\Users\User\OneDrive\Desktop\Session3-C\bin\Debug\net9.0\Session3-C.deps.json
+C:\Users\User\OneDrive\Desktop\Session3-C\bin\Debug\net9.0\Session3-C.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\Session3-C\bin\Debug\net9.0\Session3-C.dll
+C:\Users\User\OneDrive\Desktop\Session3-C\bin\Debug\net9.0\Session3-C.pdb
+C:\Users\User\OneDrive\Desktop\Session3-C\obj\Debug\net9.0\Session3-C.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\Session3-C\obj\Debug\net9.0\Session3-C.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\Session3-C\obj\Debug\net9.0\Session3-C.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\Session3-C\obj\Debug\net9.0\Session3-C.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\Session3-C\obj\Debug\net9.0\Session3-C.dll
+C:\Users\User\OneDrive\Desktop\Session3-C\obj\Debug\net9.0\refint\Session3-C.dll
+C:\Users\User\OneDrive\Desktop\Session3-C\obj\Debug\net9.0\Session3-C.pdb
+C:\Users\User\OneDrive\Desktop\Session3-C\obj\Debug\net9.0\Session3-C.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\Session3-C\obj\Debug\net9.0\ref\Session3-C.dll

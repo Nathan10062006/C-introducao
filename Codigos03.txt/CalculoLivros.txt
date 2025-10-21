@@ -1,0 +1,37 @@
+
+using System.IO.Compression;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Apresentar();
+        CalculoHoras();
+    }
+    public static void CalculoHoras()
+    {
+        Console.WriteLine("Qual o nome do Livro que está sendo lido?");
+        string? resposta = Console.ReadLine();
+
+        
+        Console.WriteLine("Quantas paginas tem o livro?");
+        int paginas = Convert.ToInt32(Console.ReadLine());
+
+        Console.WriteLine("Quantos segundos você demora para ler o livro?");
+        decimal segundos = Convert.ToDecimal(Console.ReadLine());
+
+        decimal tempo = paginas*segundos;
+        decimal horas = tempo/3600;
+
+        Console.WriteLine($"Você lerá {resposta} em {horas:f2} horas");
+
+    }
+    public static void Apresentar()
+    {
+        Console.WriteLine("-------------------");
+        Console.WriteLine("PROGRAMA MEDIA DE LEITURA");
+        Console.WriteLine("-------------------");
+    }    
+
+}
+

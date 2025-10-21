@@ -1,0 +1,44 @@
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Apresentar();
+        CalculoLitros();
+    }
+
+    public static void Apresentar()
+    {
+        Console.WriteLine("-------------------");
+        Console.WriteLine("PROGRAMA REABASTECIMENTO");
+        Console.WriteLine("-------------------");
+    }
+
+    public static void CalculoLitros()
+    {
+        Console.Write("Qual a capacidade do tanque? ");
+        double capacidade = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Qual a quantidade atual de combustível? ");
+        double atual = Convert.ToDouble(Console.ReadLine());
+
+        
+        bool precisa = VerificarReabastecimento(capacidade, atual);
+
+        Console.WriteLine($"Carro precisa ser reabastecido? {precisa.ToString().ToLower()}");
+    }
+    public static bool VerificarReabastecimento(double capacidade, double atual)
+    {
+        double limite = capacidade / 4.0; 
+        
+        if (atual <= limite)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
+    }
+}

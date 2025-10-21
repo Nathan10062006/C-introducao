@@ -1,0 +1,31 @@
+using System;
+using System.Globalization;
+
+namespace Session3_C 
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("---------------------------------------------");
+            Console.WriteLine("-- PROGRAMA DE VERIFICAÇÃO --");
+            Console.WriteLine("---------------------------------------------");
+            Console.WriteLine("Informe um número inteiro para verificar se é par:");
+            int numero = Convert.ToInt32(Console.ReadLine());
+            int resultadoCodigo = VerificarPar(numero);
+            string resultadoFinal = (resultadoCodigo == 1) ? "Sim" : "Não";
+            Console.WriteLine($"Número é par? {resultadoFinal}"); 
+        }
+        public static int VerificarPar(int numero)
+        {
+            if (numero % 2 == 0)
+            {
+                return 1;
+            }
+            else
+            {
+                return 0;
+            }
+        }
+    }
+}

@@ -1,0 +1,35 @@
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Apresentar();
+        Pergunta();
+    }
+    public static void Pergunta()
+    {
+       Console.WriteLine("Quem é o personagem principal do seriado Chaves?");
+        Console.Write("Digite sua resposta: ");
+
+
+        string? resposta = Console.ReadLine();
+
+
+        if (resposta == "Chaves" || resposta == "chaves")
+        {
+            Console.WriteLine("Resposta correta: verdadeiro");
+        }
+        else
+        {
+            Console.WriteLine("Resposta correta: falso");
+        }
+    }
+    public static void Apresentar()
+    {
+        Console.WriteLine("-------------------");
+        Console.WriteLine("PROGRAMA DOS PERSONAGENS");
+        Console.WriteLine("-------------------");
+    }    
+
+}
+

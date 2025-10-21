@@ -1,0 +1,50 @@
+using System;
+using System.Globalization;
+
+namespace Session3_C
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("---------------------------------------------");
+            Console.WriteLine("-- PROGRAMA DO AÇAI DIFERENTE --");
+            Console.WriteLine("---------------------------------------------");
+
+
+            Console.WriteLine("Informe a quantidade de açais pequenos desejados:");
+            int peq = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Informe a quantidade de açais medios desejados:");
+            int medio = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Informe a quantidade de açais grandes desejados:");
+            int grande = Convert.ToInt32(Console.ReadLine());
+            decimal precoPequeno = 13.50M;
+            decimal precoMedio = 15.00M;
+            decimal precoGrande = 17.00M;
+
+            
+            decimal valorTotal = CalcularTotal(
+                peq, precoPequeno,
+                medio, precoMedio,
+                grande, precoGrande
+            );
+
+            Console.WriteLine($"O Valor Total da sua compra é: R$ {valorTotal:N2}");
+
+        }
+         public static decimal CalcularTotal(
+            int qtdPequeno, decimal precoPequeno,
+            int qtdMedio, decimal precoMedio,
+            int qtdGrande, decimal precoGrande)
+        {
+            
+            decimal totalPequeno = qtdPequeno * precoPequeno;
+            decimal totalMedio = qtdMedio * precoMedio;
+            decimal totalGrande = qtdGrande * precoGrande;
+
+            decimal valorTotal = totalPequeno + totalMedio + totalGrande;
+            
+            return valorTotal;
+        }
+    }
+}

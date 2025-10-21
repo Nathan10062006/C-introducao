@@ -1,0 +1,23 @@
+using System.Globalization;
+
+namespace Session3_C;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("-----------------------");
+        Console.WriteLine("Programa dos Açais");
+        Console.WriteLine("-----------------------");
+        Console.WriteLine("Digite o numero de açais desejados:");
+        decimal valor = Convert.ToDecimal(Console.ReadLine());
+        decimal conversão = Solicitar(valor);
+        Console.WriteLine("O total a pagar é  " + conversão);
+    }
+
+    public static decimal Solicitar(decimal valor)
+    {
+        decimal conversão = valor * 13.5M;
+        return conversão;
+    }
+}

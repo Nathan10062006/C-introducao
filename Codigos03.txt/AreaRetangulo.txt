@@ -1,0 +1,61 @@
+using System;
+using System.Globalization;
+
+namespace estudocsharp2 
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("---------------------------------------------");
+            Console.WriteLine("-- PROGRAMA DE COMPARAÇÃO DE ÁREAS --");
+            Console.WriteLine("---------------------------------------------");
+
+            
+            Console.WriteLine("Informe a base do primeiro:");
+            decimal base1 = Convert.ToDecimal(Console.ReadLine());
+            
+            Console.WriteLine("Informe a altura do primeiro:");
+            decimal altura1 = Convert.ToDecimal(Console.ReadLine());
+
+        
+            Console.WriteLine("Informe a base do segundo:");
+            decimal base2 = Convert.ToDecimal(Console.ReadLine());
+            
+            Console.WriteLine("Informe a altura do segundo:");
+            decimal altura2 = Convert.ToDecimal(Console.ReadLine());
+            
+    
+            decimal area1 = CalcularArea(base1, altura1);
+            decimal area2 = CalcularArea(base2, altura2);
+
+            
+            int resultadoCodigo = VerificarAreasIguais(area1, area2);
+            
+            
+            string saoIguais = (resultadoCodigo == 1) ? "true" : "false";
+    
+            Console.WriteLine($"O primeiro retângulo possui área de {area1:N1}.");
+            Console.WriteLine($"O segundo retângulo possui área de {area2:N1}.");
+            Console.WriteLine($"Eles são iguais? {saoIguais}"); 
+    
+        }
+
+        public static decimal CalcularArea(decimal @base, decimal altura)
+        {
+            return @base * altura;
+        }
+
+        public static int VerificarAreasIguais(decimal area1, decimal area2)
+        {
+            if (area1 == area2)
+            {
+                return 1;
+            }
+            else
+            {
+                return 0;
+            }
+        }
+    }
+}
